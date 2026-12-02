@@ -13,6 +13,7 @@ import math
 
 CAMERA_INDEX = 0          # ลองเปลี่ยนเป็น 0 หรือ 1 ถ้าเปิดกล้องไม่ได้
 DISCORD_WEBHOOK = "YOUR_WEBHOOK_URL_HERE"   #เปลี่ยน wEBHOOKให้เป็นของตัวเอง
+DISCORD_WEBHOOK = "YOUR_WEBHOOK_URL_HERE"   #เปลี่ยน wEBHOOKให้เป็นของตัวเอง
 
 # คนที่ต้องการให้ช่วยเหลือ (เรียงตามความสำคัญ)
 PRIORITY_HELPERS = [
