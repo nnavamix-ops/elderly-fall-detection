@@ -47,4 +47,4 @@
 โปรเจกต์นี้จัดทำเป็นรายงานโครงงาน (พ.ศ. 2569)
 
 ## ผู้พัฒนา
-- nnavamix-ops (nava)
+-  (nava) chawaphon school
